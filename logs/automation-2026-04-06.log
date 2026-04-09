@@ -1,0 +1,56 @@
+14:39:46.521 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+14:39:46.534 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+14:39:46.555 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Omkar\AppData\Local\Temp\testng-eclipse--1695780827\testng-customsuite.xml
+
+14:39:46.608 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+14:39:47.040 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@781f10f2: 192 ms
+14:39:47.119 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@c5ee75e: 32 ms
+14:39:47.141 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@53dacd14: 22 ms
+14:39:47.159 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@5c18016b: 17 ms
+14:39:47.173 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@1ae67cad: 13 ms
+14:39:47.173 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2f6e28bc: 0 ms
+14:40:22.150 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml"
+14:40:22.694 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml
+
+14:43:15.893 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml"
+14:43:16.533 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml
+
+14:43:38.950 [main] INFO  testCases.TC01_AccRegistration - ****TC01_AccRegistration started****
+14:43:40.735 [main] INFO  testCases.TC01_AccRegistration - **** Mobile number entered****
+14:43:41.754 [main] INFO  testCases.TC01_AccRegistration - **** DOB selected****
+14:43:42.544 [main] INFO  testCases.TC01_AccRegistration - **** Email address entered****
+14:43:42.600 [main] INFO  testCases.TC01_AccRegistration - **** Password entered****
+14:43:43.839 [main] INFO  testCases.TC01_AccRegistration - ****Validation part here..****
+14:43:43.844 [main] ERROR testCases.TC01_AccRegistration - Test Failed
+14:43:43.844 [main] DEBUG testCases.TC01_AccRegistration - Debug logs..
+14:43:43.845 [main] INFO  testCases.TC01_AccRegistration - ****Finished TC01_AccRegistration****
+14:44:11.336 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml"
+14:44:11.917 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml
+
+14:44:21.727 [TestNG-test-Test-2] INFO  testCases.TC01_AccRegistration - ****TC01_AccRegistration started****
+14:44:23.875 [TestNG-test-Test-2] INFO  testCases.TC01_AccRegistration - **** Mobile number entered****
+14:44:25.303 [TestNG-test-Test-2] INFO  testCases.TC01_AccRegistration - **** DOB selected****
+14:44:26.638 [TestNG-test-Test-2] INFO  testCases.TC01_AccRegistration - **** Email address entered****
+14:44:26.793 [TestNG-test-Test-2] INFO  testCases.TC01_AccRegistration - **** Password entered****
+14:44:28.217 [TestNG-test-Test-2] INFO  testCases.TC01_AccRegistration - ****Validation part here..****
+14:44:28.230 [TestNG-test-Test-2] ERROR testCases.TC01_AccRegistration - Test Failed
+14:44:28.230 [TestNG-test-Test-2] DEBUG testCases.TC01_AccRegistration - Debug logs..
+14:44:28.231 [TestNG-test-Test-2] INFO  testCases.TC01_AccRegistration - ****Finished TC01_AccRegistration****
+15:19:19.522 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml"
+15:19:20.052 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml
+
+15:19:25.003 [main] INFO  testCases.TC02_AccLogin - ****TC02_AccLogin started*****
+15:19:27.270 [main] INFO  testCases.TC02_AccLogin - ****TC02_AccLogin finished****
+16:22:09.199 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml"
+16:22:09.751 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Omkar\eclipse-workspace\WebTestingUsing_Selenium\testng1.xml
+
+16:22:19.655 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:22:19.660 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:22:19.663 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:22:20.568 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
